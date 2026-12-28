@@ -1,0 +1,1 @@
+{"required":true,"package":"apollo.mixin","compatibilityLevel":"JAVA_21","client":["OutlineMixin","SkyMixin","CrosshairMixin","ModelMixin","XrayMixin","LookMixin","CameraMixin"],"injectors":{"defaultRequire":1}}
